@@ -1,0 +1,156 @@
+<<<<<<< HEAD
+# Python
+=======
+# Byte-compiled / optimized / DLL files
+>>>>>>> 46fbdc18e6ffa66481b890c29e2420267cc2089e
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+<<<<<<< HEAD
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+=======
+
+# C extensions
+*.pyd
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+yakvenv/
+
+# Distribution / packaging
+build/
+>>>>>>> 46fbdc18e6ffa66481b890c29e2420267cc2089e
+dist/
+downloads/
+eggs/
+.eggs/
+<<<<<<< HEAD
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Kafka/Testing
+*.tmp
+*.temp
+=======
+*.egg-info/
+*.egg
+parts/
+sdist/
+var/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# pyenv
+.python-version
+
+# mypy / pytype
+.mypy_cache/
+.pytype/
+
+# Django / Flask / other frameworks
+*.log
+local_settings.py
+db.sqlite3
+instance/
+.webassets-cache
+
+# Sphinx
+docs/_build/
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Editor backups
+*~
+*.swp
+
+# Environment files
+.env
+.env.*
+
+# Logs and runtime
+*.log
+**/yak_log.jsonl
+
+# Data
+data/
+
+# Temporary files
+*.tmp
+*.bak
+
+# PyInstaller
+*.manifest
+*.spec
+
+# VS Code workspace storage
+*.code-workspace
+
+# Misc
+*.so
+*.dSYM
+>>>>>>> 46fbdc18e6ffa66481b890c29e2420267cc2089e
